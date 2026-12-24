@@ -1,0 +1,5 @@
+# Generated taskbar separator assets are reproducible from the PowerShell script.
+output/*
+!output/.gitkeep
+
+*.code-workspace
